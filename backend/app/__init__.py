@@ -1,0 +1,1 @@
+"""Image Annotation Platform API."""
